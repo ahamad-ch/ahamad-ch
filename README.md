@@ -6,7 +6,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shamahamad/)
 [![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-F58025?style=flat-square&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/11264271/sham-ahamad)
-[![Archi's Academy](https://img.shields.io/badge/Archi%27s_Academy-111827?style=flat-square&logo=github&logoColor=white)](https://github.com/archis-academy)
+[![Archi's Academy](https://img.shields.io/badge/Archi%27s_Academy-111827?style=flat-square&logo=github&logoColor=white)](https://www.archisacademy.com)
 [![Ridefluencer](https://img.shields.io/badge/Ridefluencer-111827?style=flat-square&logo=googlechrome&logoColor=white)](https://ridefluencer.com)
 [![TeamCraft](https://img.shields.io/badge/TeamCraft-4F46E5?style=flat-square&logo=googlechrome&logoColor=white)](https://jointeamcraft.com)
 ![Location](https://img.shields.io/badge/Eski%C5%9Fehir,_T%C3%BCrkiye-334155?style=flat-square&logo=googlemaps&logoColor=white)
